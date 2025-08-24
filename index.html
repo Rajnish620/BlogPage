@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>blog Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="csharp-logo.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+
+<body>
+
+    <nav>
+        <div class="nav">
+            <ul>
+                <li><i class="fa-solid fa-bars menu"></i></li>
+                <li><img src="csharp-logo.webp" alt=""></li>
+                <p>C# corner</p>
+
+                <li><input type="text" placeholder="Search"></li>
+                
+            </ul>
+            <ul>
+                <li><a href="#">Tech</a></li>
+                <li><a href="#">News</a></li>
+                <li><a href="#">Videos</a></li>
+                <li><a href="#">Forums</a></li>
+                <li><a href="#">Trainings</a></li>
+                <li><a href="#">Books</a></li>
+                <li><a href="#">Events</a></li>
+
+            </ul>
+            <ul>
+                <li><i class="fa-solid fa-sun"></i></li>
+                <li> <button class="Contribute-button"><i class="fa-solid fa-plus" style="margin-top: 0px;"></i>
+                        Contribute</button></li>
+                <li><i class="fa-solid fa-ellipsis menu"></i></li>
+            </ul>
+
+        </div>
+    </nav>
+    <div class="main">
+
+        <div class="sidebar">
+
+            <ul id="top-icons">
+                <li><i class="fa-solid fa-bars"></i></li>
+                <li><i class="fa-regular fa-house"></i></li>
+                <li><i class="fa-solid fa-window-maximize"></i></li>
+                <li><i class="fa-solid fa-wallet"></i></li>
+                <li><i class="fa-solid fa-lightbulb"></i></li>
+                <li><i class="fa-solid fa-award"></i></li>
+                <li> <i class="fa-solid fa-user-group"></i></li>
+                <li><i class="fa-solid fa-gift"></i></li>
+                <li><i class="fa-solid fa-wrench"></i></li>
+                <li><img src="csharp-logo.webp" alt="logo"></li>
+
+            </ul>
+            <ul id="bottom-icons">
+                <li><i class="fa-solid fa-user-plus"></i></li>
+                <li><i class="fa-solid fa-unlock"></i></li>
+            </ul>
+
+        </div>
+
+        <div class="main-content">
+
+            <h1> Mastering Prompt Engineering - just $499 -Enroll Now</h1>
+
+            <div class="container-DCL">
+
+                <div class="oracle-logo">
+                    <img src="055534AM.webp" alt="ORACLE">
+                    <p>Mastering GRANT & REVOKE in Oracle Database (DCL) — Complete Guide with Examples</p>
+                </div>
+
+                <div class="icons">
+
+                    <ul>
+                        <div>
+                            <img src="DefaultAuthorImage.jpg.jpeg" alt="DefaultAuthorImage">
+                            <p>Krishna</p>
+                        </div>
+                        <li><i class="fa-solid fa-business-time"> </i>jun 05</li>
+                        <li><i class="fa-regular fa-eye"></i>1k</li>
+                        <li><i class="fa-regular fa-message"></i>0</li>
+                        <li><i class="fa-regular fa-thumbs-up"></i>0</li>
+                        <li><i class="fa-solid fa-coins"></i>25</li>
+                    </ul>
+                    <button>blog</button>
+                </div>
+
+            </div>
+            <div class="introduction-and-content">
+                <h2>Introduction</h2>
+                <p>In Oracle Database <b>DCL (Data Control Language)</b>commands are essential for <b>managing user
+                        access and database security.</b></p>
+                <p>The two primary DCL commands are:</p>
+                <ul>
+                    <li>GRANT — To <b>assign privileges</b> to users or roles.</li>
+                    <li>REVOKE — To<b>remove privileges </b> from users or roles.</li>
+                </ul>
+                <p>These commands control access to:</p>
+                <ul>
+                    <li>Tables</li>
+                    <li>Views</li>
+                    <li>Procedures</li>
+                    <li>Other database objects</li>
+                </ul>
+                <h2>1. What Is GRANT in Oracle?</h2>
+                <p>The GRANT command is used to give users or roles specific privileges on database objects.</p>
+                <p> <b>Common Privileges:</b></p>
+                <ul>
+                    <li>SELECT — Read data from tables.</li>
+                    <li>INSERT — Add new records.</li>
+                    <li>UPDATE — Modify existing records.</li>
+                    <li>DELETE — Remove records.</li>
+                    <li>CONNECT — Allow user login.</li>
+                    <li>RESOURCE — Allow creation of tables, views, etc.</li>
+                </ul>
+                <h2>2. What Is REVOKE in Oracle?</h2>
+                <p>The REVOKE command removes previously granted privileges from users or roles.</p>
+                <h2>3. How to Create a User and Grant Privileges (Step-by-Step)</h2>
+                <h4>Step 1: Create a New User</h4>
+                <table>
+                    <tr>
+                        <td> 1 </td>
+                        <td> CREATE USER c##SANDHIYA IDENTIFIED BY Admin;</td>
+                    </tr>
+                </table>
+                <h4>Step 2: Grant Basic Access (Login & Resource Use)</h4>
+                <table>
+                    <tr>
+                        <td> 1 </td>
+                        <td> GRANT CONNECT, RESOURCE TO c##SANDHIYA;</td>
+                    </tr>
+                </table>
+                <ul>
+                    <li>CONNECT → Allows user to log in.</li>
+                    <li>RESOURCE → Allows user to create tables, views, etc.</li>
+                </ul>
+                <h4>Step 3: Grant Privileges on Specific Table</h4>
+                <table>
+                    <tr>
+                        <td> 1 </td>
+                        <td> GRANT SELECT ON EMP_IND TO c##SANDHIYA;</td>
+                    </tr>
+                    <tr>
+                        <td> 2 </td>
+                        <td> </td>
+                    </tr>
+                    <tr>
+                        <td> 3 </td>
+                        <td> GRANT INSERT, UPDATE, DELETE ON EMP_IND TO c##SANDHIYA;</td>
+                    </tr>
+                </table>
+                <p><b>Tip:</b>Always grant the least amount of privileges necessary for the task.</p>
+                <h2>4. REVOKE Privileges from a User</h2>
+                <p><b>Revoke SELECT Privilege Only</b></p>
+                <table>
+                    <tr>
+                        <td> 1 </td>
+                        <td> REVOKE SELECT ON EMP_IND FROM c##SANDHIYA;</td>
+                    </tr>
+                </table>
+                <p><b>Revoke All Privileges on a Table</b></p>
+                <table>
+                    <tr>
+                        <td> 1 </td>
+                        <td> REVOKE ALL ON EMP_IND FROM c##SANDHIYA;</td>
+                    </tr>
+                </table>
+                <h2>5. Granting Public Access (All Users)</h2>
+                <p>Sometimes, companies need to allow all users to view a table.</p>
+                <p><b>Grant SELECT to All Users</b></p>
+                <table>
+                    <tr>
+                        <td> 1 </td>
+                        <td> GRANT SELECT ON EMP_IND TO PUBLIC;</td>
+                    </tr>
+                </table>
+                <p><b>Revoke SELECT from All Users</b></p>
+                <table>
+                    <tr>
+                        <td> 1 </td>
+                        <td> REVOKE SELECT ON EMP_IND FROM PUBLIC;</td>
+                    </tr>
+                </table>
+                <p><b>Note: </b>PUBLIC means every current and future database user.</p>
+                <h2>6. Role-Based Access Control (Efficient Privilege Management)</h2>
+                <p>Roles work like <b>permission groups </b>(similar to WhatsApp groups for users).</p>
+                <p><b>Step 1: Create a Role</b></p>
+                <table>
+                    <tr>
+                        <td> 1 </td>
+                        <td> CREATE ROLE company_reader;</td>
+                    </tr>
+                </table>
+                <p><b>Step 2: Grant Privileges to Role</b></p>
+                <table>
+                    <tr>
+                        <td> 1 </td>
+                        <td>GRANT SELECT ON EMP_IND TO company_reader;</td>
+                    </tr>
+                </table>
+                <p><b>Step 3: Assign Role to Users</b></p>
+                <table>
+                    <tr>
+                        <td> 1 </td>
+                        <td>GRANT company_reader TO c##SANDHIYA, c##ARUN, c##DIVYA;</td>
+                    </tr>
+                </table>
+                <p><b>Step 4: Revoke Role from a User</b></p>
+                <table>
+                    <tr>
+                        <td> 1 </td>
+                        <td>REVOKE company_reader FROM c##DIVYA;</td>
+                    </tr>
+                </table>
+                <p><b>Tip: </b> Roles can also have privileges like INSERT, UPDATE, and DELETE:</p>
+                <table>
+                    <tr>
+                        <td> 1 </td>
+                        <td>GRANT INSERT, UPDATE, DELETE ON EMP_IND TO company_reader;</td>
+                    </tr>
+                </table>
+                <h3>Quick Reference — Privilege Keywords</h3>
+                <div class="Quick-Reference">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Keyword</th>
+                                <th>Meaning</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>SELECT</td>
+                                <td>Read/view data</td>
+                            </tr>
+                            <tr>
+                                <td>INSERT</td>
+                                <td>Add new rows</td>
+                            </tr>
+                            <tr>
+                                <td>UPDATE</td>
+                                <td>Modify existing records</td>
+                            </tr>
+                            <tr>
+                                <td>DELETE</td>
+                                <td>Remove records</td>
+                            </tr>
+                            <tr>
+                                <td>REFERENCES</td>
+                                <td>Define foreign key constraints</td>
+                            </tr>
+                            <tr>
+                                <td>ALTER</td>
+                                <td>Change table structure</td>
+                            </tr>
+                            <tr>
+                                <td>INDEX</td>
+                                <td>Create indexes</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h4>Security Tip:</h4>
+                <p>Always follow the <b>Principle of Least Privilege:</b></p>
+                <p><b>Grant users only the permissions they absolutely need to perform their duties.</b></p>
+                <p>This reduces security risks and prevents unauthorized changes.</p>
+                <h2>Conclusion</h2>
+                <p>By effectively using GRANT and REVOKE commands, you can:</p>
+                <ul>
+                    <li>Control user access to database objects</li>
+                    <li>Enhance security</li>
+                    <li>Manage large teams easily through roles</li>
+                </ul>
+                <div class="People-also-reading">
+                    <h4>People also reading</h4>
+
+                    <li>
+                        <p>Understanding the GRANT and REVOKE Commands in Oracle Database.</p>
+                        <i class="fa-solid fa-plus"></i>
+
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Role-Based Access Control in Oracle Database.</p>
+                        <i class="fa-solid fa-plus"></i>
+
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Creating Users and Granting Privileges in Oracle Database.</p>
+                        <i class="fa-solid fa-plus"></i>
+
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Revoking Privileges from a User in Oracle Database.</p>
+                        <i class="fa-solid fa-plus"></i>
+
+                    </li>
+                    <hr>
+                    <li>
+                        <p>Granting Public Access in Oracle Database.</p>
+                        <i class="fa-solid fa-plus"></i>
+                    </li>
+
+                </div>
+                <div class="comments-box">
+                    (0) Comments
+                    <div>
+                        <img src="DefaultAuthorImage.jpg.jpeg" alt=""></span>
+                        <textarea placeholder="Type your comment here and press Key (Minimum 10 character)"
+                             id="comment"></textarea>
+                    </div>
+                </div>
+            </div>
+           
+        </div>
+
+        <div class="ads">
+            <div class="Ebook-download">
+                <div>
+                    <p><b>Ebook download</b></p>
+                    <p>View all</p>
+                </div>
+                <div>
+                    <img src="HTML5 For Beginners (Custom).webp" alt="HTML5 For Beginners">
+                    <div id="btns">
+                        <div>HTML5ForBeginners</div>
+                        <p>Read by 55 people</p>
+                        <button>Download Now!</button>
+                    </div>
+                </div>
+            </div>
+            <div class="Upcoming-Events">
+                <div id="event">
+                    <p><b>Upcoming Events</b></p>
+                    <p>View all</p>
+                </div>
+
+                <div class="event-list">
+                    <div>
+                        <p id="AUG">AUG</p>
+                        <p id="Date"><b>19</b></p>
+                    </div>
+                    <p>Automated Sales Quote Approval Workflow for Faster Deal Closure: Automate Your Business
+                        Processes - Ep.9
+                    </p>
+                </div>
+                <div class="event-list">
+                    <div>
+                        <p id="AUG">AUG</p>
+                        <p id="Date"><b>28</b></p>
+                    </div>
+                    <p>The Cloud Show with Magnus Mårtensson ft. Mads Kempel Sørensen - Ep: 75
+                    </p>
+                </div>
+                <div class="event-list">
+                    <div>
+                        <p id="AUG">OCT</p>
+                        <p id="Date"><b>01</b></p>
+                    </div>
+                    <p>AI Agents Conference - 2025</p>
+                </div>
+
+
+
+            </div>
+        </div>
+
+
+    </div>
+ <footer>
+                <div class="footer">
+                    <div class="social-Media-logo">
+                        <ul >
+                            <li><i class="fa-brands fa-facebook-f"></i></li>
+                            <li><i class="fa-brands fa-x-twitter"></i></li>
+                            <li><i class="fa-brands fa-linkedin-in"></i></li>
+                            <li><i class="fa-brands fa-youtube"></i></li>
+                            <li><i class="fa-brands fa-windows"></i></li>
+                            <li><i class="fa-brands fa-android"></i></li>
+                            <li><i class="fa-brands fa-apple"></i></li>
+                            <li><i class="fa-regular fa-address-card"></i></li>
+                        </ul>
+                    </div>
+                    <div class="footer-link">
+                        <a href="#">About Us</a>
+                        <a href="#">Contact Us</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms</a>
+                        <a href="#">Media Kit</a>
+                        <a href="#">Partners</a>
+                        <a href="#">C# Tutorials</a>
+                        <a href="#">Consultants</a>
+                        <a href="#">Ideas</a>
+                        <a href="#">Report A Bug</a>
+                        <a href="#">FAQs</a>
+                        <a href="#">Certifications</a>
+                        <a href="#">Sitemap</a>
+                        <a href="#">Stories</a>
+                        <a href="#">CSharp TV</a>
+                        <a href="#">DB Talks</a>
+                        <a href="#">Let's React</a>
+                        <a href="#">Web3 Universe</a>
+                        <a href="#">Interviews.help</a>
+                        <a href="#">Jumpstart Blockain</a>
+                        <a href="#">Build with JavaScript</a>
+                    </div>
+                    <hr>
+                    <div class="copyright">
+                        <p>©2025 C# Corner.</p>
+                        <p>All contents are copyright of their authors.</p>
+                    </div>
+                </div>
+            </footer>
+
+</body>
+
+</html>

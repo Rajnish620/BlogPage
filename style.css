@@ -1,0 +1,595 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+
+
+    background-color: #0d1b2a;
+    color: rgb(178, 201, 249);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #192549;
+    color: #d1d4db;
+    height: 60px;
+    width: 100%;
+    box-shadow: 0px 0px 1px 1px rgba(0, 0, 0, 0.5);
+    font-size: 13px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 10px 10px 0px 0px;
+    position: fixed;
+}
+
+.nav ul {
+
+    list-style: none;
+    display: flex;
+    margin-right: 10px;
+    gap: 10px;
+
+}
+
+.nav ul p {
+    font-size: 20px;
+    margin-top: 8px;
+    height: 30px;
+    width: 100px;
+
+}
+
+.nav ul li i {
+    position: relative;
+    margin-top: 11px;
+
+
+}
+
+
+.nav ul li .menu {
+    display:none;
+    font-size: 15px;
+    margin-top: 12px;
+    margin-right: 15px;
+    
+}
+
+
+.nav button {
+    background-color: #0079c7;
+    color: #fff;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 59px;
+    cursor: pointer;
+    margin-right: 10px;
+
+}
+
+.nav ul li input {
+    background-color: #151a1e;
+    height: 30px;
+    width: 190px;
+    color: #ffffff;
+    border-radius: 20px;
+    border: none;
+    padding-left: 10px;
+    padding-top: 2px;
+    margin-top: 6px;
+    margin-right: 5px;
+    box-shadow: 0px 0px 1px 1px rgba(0, 0, 0, 0.5);
+
+}
+
+/* main==================================================*/
+.main {
+    padding-top: 60px;
+    display: flex;
+    flex-direction: row;
+
+}
+
+
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: fixed;
+    background-color: rgb(50 49 68);
+    width: 50px;
+    height: 100vh;
+
+}
+
+
+.sidebar ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.sidebar #top-icons li {
+    margin-top: 1px;
+    padding: 5px;
+    transition: 1s;
+
+}
+
+.sidebar #top-icons li img {
+    height: 30px;
+
+
+}
+
+.sidebar #top-icons li i {
+    color: #83aac5;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.sidebar #top-icons li:hover {
+    background-color: #3a4076;
+}
+
+.sidebar #bottom-icons {
+
+    margin-bottom: 55px;
+
+}
+
+.sidebar #bottom-icons li {
+    margin-top: 1px;
+    color: #83aac5;
+    padding: 5px;
+    transition: 1s;
+
+}
+
+.sidebar #bottom-icons li:hover {
+    background-color: #414fab;
+}
+
+
+.nav ul li a {
+    text-decoration: none;
+    color: #d1d4db;
+}
+
+
+.main-content {
+
+
+    height: 100%;
+    margin-left: 65px;
+    margin-right: 10px;
+    
+
+
+}
+
+
+.main-content h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 0px 0px 5px 5px;
+    background-color: rgb(98, 55, 198);
+
+}
+
+
+.main-content .container-DCL {
+    background-color: #202941;
+    border-radius: 10px;
+    margin-top: 10px;
+   
+
+
+}
+
+.main-content .oracle-logo {
+    display: flex;
+    font-size: 25px;
+    padding: 10px 0px 10px 10px;
+
+}
+
+
+
+.main-content .oracle-logo img {
+    border-radius: 50%;
+    height: 100%;
+    width: 45px;
+    margin-right: 10px;
+
+
+}
+
+.main-content .icons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.main-content .icons button {
+
+    border: 1px solid rgb(254, 44, 44);
+    padding: 4px 10px 3px 10px;
+    border-radius: 19px;
+    background-color: #202941;
+    color: #e36c0b;
+    cursor: pointer;
+    height: 25px;
+    margin: 10px;
+    font-size: 12px;
+}
+.main-content .icons button:hover{
+     padding: 5px 11px 4px 11px;
+   
+}
+
+
+.main-content .icons ul {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 15px;
+    justify-content: space-around;
+    flex-direction: row;
+    margin-left: 60px;
+    padding-bottom: 10px;
+
+}
+
+.main-content .icons ul li {
+    display: flex;
+    list-style: none;
+    opacity: 0.5;
+    cursor: pointer;
+    margin-top: 10px;
+
+}
+
+.main-content .icons ul div {
+    display: flex;
+    margin-top: 10px;
+}
+
+.main-content .icons ul li i {
+    margin-left: 20px;
+    margin-top: 5px;
+    margin-right: 5px;
+
+
+
+}
+
+.main-content .icons ul div img {
+    height: 25px;
+    border-radius: 50%
+}
+
+.main-content .icons ul div p {
+    margin-left: 10px;
+
+
+}
+
+.introduction-and-content {
+    margin-left: 40px;
+}
+
+.introduction-and-content ul {
+    margin-left: 15px;
+}
+
+.introduction-and-content p {
+
+    padding: 10px;
+}
+
+.introduction-and-content h2,
+h3,
+h4,
+table {
+
+    padding: 10px;
+
+}
+
+.introduction-and-content table {
+    border: 1px solid rgb(157, 185, 240);
+    width: 100%;
+    border-radius: 10px;
+
+
+}
+
+.introduction-and-content table tbody tr td {
+    padding: 5px;
+}
+.introduction-and-content table tr th{
+    background-color: #0079c7;
+}
+
+.introduction-and-content ul li {
+    margin-left: 30px;
+}
+
+.introduction-and-content .People-also-reading {
+    border: 1px solid #0079c7;
+    margin: 10px;
+    background-color: #1f222c;
+    border-radius: 8px;
+}
+
+.introduction-and-content .People-also-reading hr {
+    margin-left: 20px;
+    margin-right: 20px;
+    border: none;
+    background-color: #0079c7;
+    height: 1px;
+
+
+}
+
+.introduction-and-content .People-also-reading p {
+    padding-bottom: 20px;
+}
+
+.introduction-and-content .People-also-reading li {
+    display: flex;
+    justify-content: space-between;
+    margin-right: 30px;
+
+
+}
+
+.introduction-and-content .People-also-reading li i {
+    margin-top: 15px;
+}
+
+.introduction-and-content .comments-box {
+    border: #0079c7;
+    background-color: #202941;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.introduction-and-content .comments-box div {
+    display: flex;
+}
+
+.introduction-and-content .comments-box div img {
+    border-radius: 50%;
+    height: 40px;
+    margin-right: 10px;
+    margin-top: 7px;
+}
+
+.introduction-and-content .comments-box #comment {
+    border-radius: 8px;
+    margin-top: 7px;
+    padding: 10px;
+    background-color: #1f222c;
+    color: #9fd9ff;
+    width: 100%;
+    height:50px;
+   
+}
+
+/* .ads  ----------------------------------------------------------*/
+
+
+.ads>div {
+
+    width: 380px;
+    border-radius: 6px;
+    background-color: #202941;
+    margin: 10px 20px 10px 0px;
+
+}
+
+.Ebook-download>div {
+    display: flex;
+    justify-content: space-between;
+    padding: 17px 12px 0px 12px;
+
+
+}
+
+.Ebook-download>div img {
+    height: 170px;
+    padding-bottom: 20px;
+
+
+}
+
+.Ebook-download>div>div {
+    margin-right: 60px;
+}
+
+.Ebook-download #btns>div,
+button {
+    margin-bottom: 8px;
+}
+
+.Ebook-download #btns>button {
+    padding: 9px 7px 7px 7px;
+    border-radius: 6px;
+    background-color: #202941;
+    border: 2px solid rgb(35, 170, 35);
+    color: rgb(35, 170, 35);
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 7px;
+}
+.Ebook-download #btns>button:hover{
+    background-color:rgb(35, 170, 35);
+     color: rgb(234, 246, 249);
+}
+
+.Ebook-download #btns>p {
+    opacity: 0.65;
+}
+
+.Ebook-download #btns div {
+    font-size: 17px;
+}
+
+.Upcoming-Events>div {
+    display: flex;
+    padding: 17px 12px 0px 12px;
+    padding: 10px;
+
+}
+
+.Upcoming-Events>#event {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+.event-list {
+    display: flex;
+}
+
+.event-list>div {
+    margin-right: 15px;
+}
+
+.event-list>p {
+    margin-top: 8px;
+    font-size: 12px;
+
+}
+
+.event-list>div #AUG {
+    background-color: rgb(79, 67, 103);
+    color: #ffd0d0;
+    padding: 6px 10px 4px 10px;
+    border-radius: 5px 5px 0px 0px;
+    font-size: 12px;
+}
+
+.event-list>div #Date {
+    background-color: rgb(80, 129, 241);
+    color: #ffd0d0;
+    font-size: 20px;
+    padding: 1px 0px 1px 11px;
+    border-radius: 0px 0px 5px 5px;
+}
+
+/* footer================================================== */
+
+.footer {
+    background-color: #202941;
+    width: 100%;
+    margin-top: 25px;
+}
+
+.footer .social-Media-logo ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    list-style: none;
+    color: #192549;
+
+}
+
+.footer .social-Media-logo ul li {
+    margin: 15px 0px 10px 20px;
+    color: rgb(178, 201, 249);
+    font-size: 25px;
+    opacity: 0.65;
+    cursor: pointer;
+}
+
+.footer .footer-link {
+    display: flex;
+    justify-content: center;
+    flex-flow: row wrap;
+    margin-left: 126px;
+    margin-right: 126px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+
+.footer .footer-link a {
+    margin: 4px;
+    font-size: 13px;
+    text-decoration: none;
+    color: rgb(178, 201, 249);
+    margin-bottom: 10px;
+}
+
+.footer .copyright {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 40px;
+    margin-top: 20px;
+    font-size: 11px;
+    opacity: 0.8;
+}
+
+.footer hr {
+    margin-left: 20px;
+    margin-right: 20px;
+    border: none;
+    background-color: #0079c7;
+    height: 1px;
+}
+
+@media(max-width:1000px) {
+    .nav ul li a {
+        display: none;
+        margin: 0px;
+    }
+
+    .nav ul li button {
+        display: none;
+    }
+
+    .nav ul li>.menu {
+       display: flex;
+    
+    }
+    .sidebar {
+        display: none;
+    }
+    .main-content {
+    margin-left: 10px;
+    }
+   
+.ads{
+    display: none;
+}
+.nav ul li input {
+    display: none;
+}
+}
+@media(max-width:1300px) {
+.main-content h1 {
+    display: none;
+
+
+}
+}
+
+@media(max-width:700px){
+    .footer .social-Media-logo ul li {
+    font-size: 20px;
+        margin: 15px 0px 10px 14px;
+}
+}
